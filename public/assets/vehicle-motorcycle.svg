@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Illustration of a city motorcycle</title>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f2eaff"/>
+      <stop offset="1" stop-color="#def3f0"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="26" fill="url(#sky)"/>
+  <circle cx="500" cy="72" r="32" fill="#fff" opacity=".8"/>
+  <path d="M0 271c118-45 201-48 320-17 108 28 212 29 320-8v114H0z" fill="#cfe9e5"/>
+  <ellipse cx="325" cy="286" rx="145" ry="14" fill="#15354b" opacity=".12"/>
+  <circle cx="225" cy="255" r="48" fill="none" stroke="#293b4e" stroke-width="16"/>
+  <circle cx="425" cy="255" r="48" fill="none" stroke="#293b4e" stroke-width="16"/>
+  <path d="m225 255 74-88 65 88H225l82-2 42-65 76 67" fill="none" stroke="#e77843" stroke-linecap="round" stroke-linejoin="round" stroke-width="13"/>
+  <path d="m299 167 20-30h47l27 16-8 18h-50l-20 23z" fill="#293b4e"/>
+  <path d="m342 139 13-24h42l18 11-5 10h-38l-8 14z" fill="#293b4e"/>
+  <path d="m416 126 36 4 20 24-13 9-23-18-32-3z" fill="#293b4e"/>
+  <path d="m288 164 30 3-15 32-27-3z" fill="#f6bd65"/>
+  <path d="M338 220h61" stroke="#293b4e" stroke-linecap="round" stroke-width="11"/>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Illustration of a comfortable SUV</title>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#fff3df"/>
+      <stop offset="1" stop-color="#e8eefa"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#5485e6"/>
+      <stop offset="1" stop-color="#315db9"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="26" fill="url(#sky)"/>
+  <circle cx="500" cy="72" r="32" fill="#fff" opacity=".8"/>
+  <path d="M0 271c118-45 201-48 320-17 108 28 212 29 320-8v114H0z" fill="#dce8f5"/>
+  <ellipse cx="324" cy="282" rx="207" ry="17" fill="#15354b" opacity=".12"/>
+  <path d="m121 222 26-75c7-21 26-36 49-39l174-12c21-2 42 5 57 20l64 63 48 13c13 4 22 16 22 30v45H112v-23c0-10 3-17 9-22z" fill="url(#body)"/>
+  <path d="m207 142 154-10c17-1 32 5 44 18l45 48H188l15-46c1-5 2-8 4-10z" fill="#c7e5ef"/>
+  <path d="m216 139 4 59h-32l15-46c1-5 6-10 13-13z" fill="#b3dce4"/>
+  <path d="m376 132 29 3c17 2 31 9 42 21l45 42h-112z" fill="#b3dce4"/>
+  <path d="M112 235h449v27H112z" fill="#26498f"/>
+  <path d="M126 211h34v13h-34z" fill="#fff2c2"/>
+  <path d="M531 211h29v13h-29z" fill="#f3bd71"/>
+  <circle cx="204" cy="275" r="37" fill="#24374a"/>
+  <circle cx="204" cy="275" r="20" fill="#d6e0e5"/>
+  <circle cx="453" cy="275" r="37" fill="#24374a"/>
+  <circle cx="453" cy="275" r="20" fill="#d6e0e5"/>
+</svg>

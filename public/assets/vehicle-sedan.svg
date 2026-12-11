@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Illustration of a modern sedan</title>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#e4f7f3"/>
+      <stop offset="1" stop-color="#d7e9f4"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#21b69f"/>
+      <stop offset="1" stop-color="#07816f"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="26" fill="url(#sky)"/>
+  <circle cx="500" cy="72" r="32" fill="#fff" opacity=".8"/>
+  <path d="M0 271c118-45 201-48 320-17 108 28 212 29 320-8v114H0z" fill="#c6e8df"/>
+  <ellipse cx="324" cy="282" rx="207" ry="17" fill="#15354b" opacity=".12"/>
+  <path d="m125 227 24-54c9-21 27-35 50-39l83-13c22-4 44 3 61 19l60 57 70 14c16 3 27 16 27 32v35H112v-25c0-12 5-22 13-26z" fill="url(#body)"/>
+  <path d="m214 147 69-11c17-3 32 2 44 14l45 44H181l17-37c3-5 8-9 16-10z" fill="#c7e9ee"/>
+  <path d="m340 153 43 41h-39l-2-52z" fill="#b3dce4"/>
+  <path d="M112 235h392v26H112z" fill="#075a54"/>
+  <path d="M132 216h33v13h-33z" rx="5" fill="#fff2c2"/>
+  <path d="M464 216h28v12h-28z" fill="#f3bd71"/>
+  <circle cx="203" cy="275" r="37" fill="#24374a"/>
+  <circle cx="203" cy="275" r="20" fill="#d6e0e5"/>
+  <circle cx="423" cy="275" r="37" fill="#24374a"/>
+  <circle cx="423" cy="275" r="20" fill="#d6e0e5"/>
+</svg>
